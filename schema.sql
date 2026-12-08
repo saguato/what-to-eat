@@ -1,7 +1,7 @@
 CREATE TABLE foods (
     food_id INTEGER PRIMARY KEY,
-    name TEXT NOT NULL,
-    heavy_on TEXT,
+    name TEXT UNIQUE NOT NULL,
+    heavy_on TEXT CHECK (heavy_on IN ('carbs', 'protein', 'veggies')),
     cooking_time INTEGER,
     diet TEXT CHECK (diet IN ('vegetarian', 'vegan')),
     effort INTEGER CHECK (effort BETWEEN 1 AND 5),
