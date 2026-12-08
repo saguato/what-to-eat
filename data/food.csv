@@ -1,0 +1,7 @@
+name,heavy_on,cooking_time,diet,effort,meal_prep,ingredients
+Pizza,carbs,90,vegetarian,4,1,cheese;tomato sauce
+Lasagne,carbs,180,,4,1,ragù;pasta;cheese
+Polpette,protein,60,,3,1,minced meat;tomato sauce
+Risotto,carbs,30,vegetarian,2,0,rice
+Ramen,carbs,40,vegetarian,2,0,udon;miso;carrot;cabbage
+Polpettone,veggies,30,vegetarian,2,0,vegetables
