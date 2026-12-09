@@ -1,7 +1,18 @@
 name,heavy_on,cooking_time,diet,effort,meal_prep,ingredients
-Pizza,carbs,90,vegetarian,4,1,cheese;tomato sauce
-Lasagne,carbs,180,,4,1,ragù;pasta;cheese
-Polpette,protein,60,,3,1,minced meat;tomato sauce
+Pizza,carbs,60,vegetarian,3,1,cheese;tomato sauce
+Lasagne,carbs,120,,4,1,tomato sauce;minced meat;pasta;cheese;milk
+Polpette,protein,50,,3,1,minced meat;tomato sauce
 Risotto,carbs,30,vegetarian,2,0,rice
-Ramen,carbs,40,vegetarian,2,0,udon;miso;carrot;cabbage
-Polpettone,veggies,30,vegetarian,2,0,vegetables
+Ramen,carbs,40,vegetarian,2,0,noodles;miso;carrot;cabbage
+Polpettone,veggies,60,vegetarian,3,1,green beans;potato
+Pasta,carbs,15,vegetarian,1,0,pasta
+Tacos,protein,20,,2,0,taco shells;cheese;minced meat;tomato sauce
+Frittata,protein,20,vegetarian,1,1,egg;zucchini;potato
+Gnocchi,carbs,60,vegetarian,3,1,potato
+Pumpkin soup,veggies,35,vegan,2,1,pumpkin;potato
+Quiche,carbs,45,vegetarian,2,1,puff pastry;egg;cream;sweet potato
+Chicken and potato,protein,40,,2,1,chicken;potato
+Couscous feta and zucchini,carbs,20,vegetarian,2,1,couscous;zucchini;feta
+Piadina,carbs,30,,3,0,zucchini;cured meats;cheese
+Egg and chicken fried rice,protein,15,,1,1,rice;egg;chicken;carrot
+Flammkuchen,carbs,20,,1,0,flammkuchen dough;sour cream;bacon
