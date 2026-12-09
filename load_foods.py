@@ -1,8 +1,15 @@
 import csv
 import sqlite3
 
-connection=sqlite3.connect("test.db")
+from pathlib import Path
+
+Path("recipes.db").unlink(missing_ok=True)
+
+connection=sqlite3.connect("recipes.db")
 cursor=connection.cursor()
+
+text=Path("schema.sql").read_text()
+cursor.executescript(text)
 
 with open("data/food.csv", newline='', encoding="utf-8") as csvfile:
     reader = csv.DictReader(csvfile)
